@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Lato:wght@300&display=swap');
+
+body {
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Fredoka One', cursive;
+}
+
+#input {
+  margin: 20px 0;
+}
+
+textarea {
+  width: 80%;
+  max-width: 500px;
+  height: 150px;
+  padding: 12px;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 4px;
+  background-color: seashell;
+  resize: none;
+  font-family: 'Lato', sans-serif;
+}
+
+#addBtn {
+  padding: 10px 20px;
+  margin: 10px;
+  font-family: 'Lato', sans-serif; /* Cambié a Lato para consistencia */
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#addBtn:hover {
+  background-color: #45a049;
+}
+
+.post {
+  padding: 12px;
+  margin: 12px auto;
+  text-align: justify;
+  background-color: lavenderblush;
+  font-family: 'Lato', sans-serif;
+  width: 80%;
+  max-width: 500px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#new {
+  padding: 12px;
+  margin: 12px;
+  background-color: mediumaquamarine;
+  font-family: 'Lato', sans-serif;
+}
+
+#notification {
+  padding: 12px;
+  margin: 12px;
+  background-color: coral;
+  font-family: 'Lato', sans-serif;
+}
+
+#notification button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#notification button:hover {
+  background-color: #da190b;
+}
+
+button {
+  margin: 5px;
+  padding: 5px 10px;
+  background-color: #008CBA;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #007B9A;
+}
